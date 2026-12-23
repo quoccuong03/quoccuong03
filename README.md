@@ -40,6 +40,8 @@ what I build on Docker and AWS. I previously led a team of four for nearly two y
 - **[asset-checker](https://github.com/quoccuong03/asset-checker)** ([live](https://tutien3d.com)) — checks GLB/glTF
   models for broken geometry, UVs, textures and budget. Runs in the browser, as an API, on the command line and as a
   GitHub Action. Self-hosted on a Raspberry Pi 5 that tests, deploys and rolls back on its own after each push.
+- **[game-asset-skills](https://github.com/quoccuong03/game-asset-skills)** — agent skills I use to ship games: a
+  Blender quality gate with an independent judge, and a Unity release pipeline that smoke-tests the real app.
 - **[booking-django](https://github.com/quoccuong03/booking-django)** — MeetSpace, a meeting-room
   booking app in Django + PostgreSQL; double-booking is prevented in the code *and* by database constraints.
 - **[react-debug-notes](https://github.com/quoccuong03/react-debug-notes)** — three React bugs written
